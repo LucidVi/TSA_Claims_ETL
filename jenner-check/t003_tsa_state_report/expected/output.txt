@@ -1,0 +1,32 @@
+                                           Frequency Report of Claims for NY                                            
+
+                                                   The FREQ Procedure
+
+Claim_Type                 Frequency    Percent
+------------------------------------------------
+Passenger Property Loss            9     75.00
+Property Damage                    3     25.00
+
+Claim_Site         Frequency    Percent
+----------------------------------------
+Checked Baggage            6     50.00
+Checkpoint                 6     50.00
+
+Disposition       Frequency    Percent
+---------------------------------------
+Closed:Settled            8     66.67
+Closed:Denied             4     33.33
+
+Frequency Report of Claims Based on Claim Type, Claim Site and Disposition
+                                               Close Amount Report for NY                                               
+
+                                                  The MEANS Procedure
+
+ Variable               Mean     Minimum        Maximum            Sum
+ ---------------------------------------------------------------------
+ Close_Amount        $343.75      $60.00      $1,200.00      $4,125.00
+ ---------------------------------------------------------------------
+
+
+The Report Only Includes Loss Report with A Number
+

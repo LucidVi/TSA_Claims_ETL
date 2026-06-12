@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_tsa_explore",
+  "source_file": "Group4_MBAN5120MidTerm.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "Data exploration section from the ETL script (PROC IMPORT, PROC CONTENTS, PROC MEANS, PROC FREQ). External libname /folders/myfolders/ replaced with relative path ./input/. Mock TSA claims data (20 rows) constructed to match the script's expected column schema."
+}

@@ -1,0 +1,29 @@
+                                                Cleaned TSA Claims Data                                                 
+
+
+  Obs                            DATE_ISSUES  CLAIM_NUMBER  DATE_RECEIVED  INCIDENT_DATE  AIRPORT_CODE                     AIRPORT_NAME        AIRLINE_NAME       CLAIM_SITE               CLAIM_TYPE         ITEM_CATEGORY  CLOSE_AMOUNT              DISPOSITION      STATENAME  STATE
+-----  -------------------------------------  ------------  -------------  -------------  ------------  -------------------------------  ------------------  ---------------  -----------------------  --------------------  ------------  -----------------------  -------------  -----
+    1  Needs Review: Missing Value            2005-0003         05SEP2005      .          MSY           Louis Armstrong New Orleans                          Checked Baggage  Passenger Property Loss  Clothing                .           .                        Louisiana      LA
+    2  No Review                              2002-0001         15JAN2002      10JAN2002  ATL           Hartsfield-Jackson Atlanta       Delta Air Lines     Checked Baggage  Passenger Property Loss  Personal Possessions       $150.00  Closed:Settled           Georgia        GA
+    3  No Review                              2002-0002         20FEB2002      18FEB2002  LAX           Los Angeles International        United Airlines     Checkpoint       Passenger Property Loss  Electronics                $300.00  Closed:Denied            California     CA
+    4  No Review                              2002-0003         05MAR2002      03MAR2002  ORD           O'Hare International             American Airlines   Checked Baggage  Property Damage          Clothing                    $75.00  Closed:Settled           Illinois       IL
+    5  No Review                              2002-0004         12APR2002      10APR2002  JFK           John F Kennedy International     JetBlue             Checkpoint       Passenger Property Loss  Jewelry/Watches            $500.00  Closed:Canceled          New York       NY
+    6  No Review                              2002-0005         20MAY2002      19MAY2002  DFW           Dallas/Fort Worth International  Southwest Airlines  Checked Baggage  Passenger Property Loss  Luggage                    $200.00  Closed:Settled           Texas          TX
+    7  Needs Review: Incident after received  2002-0006         10JUN2002      01JUL2002  nil           Not-Specified                                        Unknown          Unknown                                               $0.00  Unknown                  Nil            na
+    8  Needs Review: Incident after received  2002-0007         01JUL2002      05JUL2002  nil           Not-specified                                        Unknown          Unknown                  -                       .           Closed:Contractor Claim  Nil            na
+    9  No Review                              2003-0001         08JAN2003      05JAN2003  BOS           Boston Logan International       American Airlines   Checkpoint       Passenger Property Loss  Electronics                $450.00  Closed:Settled           Massachusetts  MA
+   10  No Review                              2003-0002         14FEB2003      12FEB2003  MIA           Miami International              American Airlines   Checked Baggage  Property Damage          Clothing                   $100.00  Closed:Denied            Florida        FL
+
+... 5 more observations (showing 10 of 15)
+
+                                                   Date Issue Summary                                                   
+
+                                                   The FREQ Procedure
+
+                                                                   Cumulative    Cumulative
+Date Issues                              Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------------------
+Needs Review: Incident after received            2     13.33            2        13.33
+Needs Review: Missing Value                      1      6.67            3        20.00
+No Review                                       12     80.00           15       100.00
+
