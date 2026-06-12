@@ -1,0 +1,79 @@
+                                                    Data exploration                                                    
+                                                   Column Attributes                                                    
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: TSA_Claims
+Observations:  20
+Variables:     13
+
+Variables (in alphabetical order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  -------------
+  1  Airline_Name   Char    200          Airline_Name
+  2  Airport_Code   Char    200          Airport Code
+  3  Airport_Name   Char    200          Airport Name
+  4  Claim_Number   Char    200          Claim Number
+  5  Claim_Site     Char    200          Claim Site
+  6  Claim_Type     Char    200          Claim Type
+  7  Close_Amount    Num      8          Close Amount
+  8  Date_Received   Num      8  DATE9.  Date Received
+  9  Disposition    Char    200          Disposition
+ 10  Incident_Date   Num      8  DATE9.  Incident Date
+ 11  Item_Category  Char    200          Item Category
+ 12  State          Char    200          State
+ 13  StateName      Char    200          State Name
+
+-------------------------------------------------------------------------------
+
+                                                    Data exploration                                                    
+                                           Summary Statistics of Close Amount                                           
+
+                                                  The MEANS Procedure
+
+ Variable            N            Mean         Std Dev        Minimum         Maximum
+ ------------------------------------------------------------------------------------
+ Close Amount       20     305.5000000     201.6960976     75.0000000     800.0000000
+ ------------------------------------------------------------------------------------
+
+                                                    Data exploration                                                    
+                                        Frequency table of Categorical Variables                                        
+
+                                                   The FREQ Procedure
+
+                                             Cumulative    Cumulative
+Claim Site         Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+Checked Baggage           10     50.00           10        50.00
+Checkpoint                10     50.00           20       100.00
+
+                                                     Cumulative    Cumulative
+Claim Type                 Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------
+Passenger Property Loss           16     80.00           16        80.00
+Property Damage                    4     20.00           20       100.00
+
+                                            Cumulative    Cumulative
+Disposition       Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+Closed:Denied             6     30.00            6        30.00
+Closed:Settled           14     70.00           20       100.00
+
+                                   Cumulative    Cumulative
+State    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+AZ               1      5.00            1         5.00
+CA               3     15.00            4        20.00
+CO               1      5.00            5        25.00
+FL               1      5.00            6        30.00
+GA               3     15.00            9        45.00
+IL               2     10.00           11        55.00
+MA               2     10.00           13        65.00
+NV               1      5.00           14        70.00
+NY               3     15.00           17        85.00
+TX               2     10.00           19        95.00
+WA               1      5.00           20       100.00
+

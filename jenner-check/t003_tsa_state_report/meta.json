@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_tsa_state_report",
+  "source_file": "Group4_MBAN5120MidTerm.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "State-level reporting section: PROC FREQ (Claim_Type/Claim_Site/Disposition frequency tables) and PROC MEANS (Close_Amount stats) for state=NY, filtered to Date_Issues='No Review'. Starts from the cleaned/sorted dataset; mock data pre-applies the ETL transforms from the original script."
+}

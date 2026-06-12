@@ -1,0 +1,42 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA tsa_claims
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote tsa_claims (15 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=tsa_claims
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from tsa_claims.
+NOTE: Wrote tsa_claims_nodup (15 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA tsa_claims_clean
+
+
+NOTE: Read 15 rows from tsa_claims_nodup.
+NOTE: Wrote tsa_claims_clean (15 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=tsa_claims_clean
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from tsa_claims_clean.
+NOTE: Wrote Group4_MBAN5120MidTerm (15 rows, 14 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Cleaned TSA Claims Data.
+NOTE: PROC PRINT data=Group4_MBAN5120MidTerm
+
+NOTE: PROC PRINT completed: 10 observations printed, 14 variables
+NOTE: Option TITLE changed to Date Issue Summary.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_date_issues.spec.json
+NOTE: PROC FREQ statement used.
+

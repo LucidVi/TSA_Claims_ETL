@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_tsa_clean",
+  "source_file": "Group4_MBAN5120MidTerm.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "Data preparation / ETL section: PROC SORT dedup, DATA step transformations (upcase/propcase, Disposition/Claim_Type cleanup, missing-value sentinels, date-issue categorization), final sort. External libname /folders/myfolders/ replaced with relative path. Mock data includes dirty rows to exercise all cleaning branches."
+}
